@@ -1,5 +1,34 @@
 export const projetos = [
   {
+    titulo: "Travel Flow — Sistema de Gestão de Cotações",
+    descricao:
+      "Sistema full stack em produção para gestão de cotações de agentes de viagens, atualmente em uso real por uma agência, com integração a múltiplas companhias aéreas.",
+
+    tecnologias: [
+      "Node.js",
+      "Express",
+      "MySQL",
+      "Next.js",
+      "Tailwind CSS",
+      "Docker",
+      "Terraform"
+    ],
+
+    detalhes: [
+      "Arquitetura completa: backend, frontend e infraestrutura",
+      "Integração com múltiplas companhias aéreas",
+      "Containerização com Docker",
+      "Infraestrutura provisionada com Terraform",
+      "Deploy em produção (Render + Vercel)"
+    ],
+
+    github: "", // código privado — projeto para cliente real
+    demo: "", // adicionar link do vídeo de demonstração quando gravar
+    privado: true, // flag pra você tratar esse card diferente no componente (ex: mostrar nota em vez de botão GitHub)
+    destaque: true // opcional: pra estilizar como projeto principal
+  },
+
+  {
     titulo: "Blog com Painel Admin",
     descricao:
       "Sistema completo de blog com autenticação de usuários e painel administrativo para criação e gerenciamento de posts.",
@@ -22,7 +51,7 @@ export const projetos = [
     ],
 
     github: "https://github.com/Gustavodev-ia/Projeto-Blog-Administrativo",
-    demo: "https://seu-projeto.vercel.app"
+    demo: "" // ⚠️ era "https://seu-projeto.vercel.app" (placeholder) — corrigir ou deixar vazio até ter link real
   },
 
   {
@@ -91,7 +120,7 @@ export const projetos = [
       "Projeto simples ideal para iniciantes"
     ],
 
-    github: "https://github.com/Gustavodev-ia",
+    github: "https://github.com/Gustavodev-ia/nome-do-repo-do-imc", // ⚠️ estava apontando só pro perfil geral — trocar pelo repo específico
     demo: ""
   }
 ]
